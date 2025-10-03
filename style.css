@@ -1,0 +1,349 @@
+body {
+    background-color: white;
+    margin: 0px;
+    padding: 0px;
+}
+
+.header {
+    background-color :red;
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    margin: 10px;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    border-radius: 5px;
+
+}
+
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px;
+   
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    letter-spacing: 0.1rem;
+}
+
+ul li a:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+ul {
+    float: right;
+
+}
+
+.logo {
+float: left;
+padding: 19px;
+text-align: left;
+    border-radius: 10px;
+}
+
+h1 {
+    color: white;
+    font-size: 60px;
+    display: inline-block;
+    padding: 0px;
+    margin: 0px;
+    padding-left: 90px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+p {
+    color: black;
+    font-size: 15px;
+
+    padding: 0px;
+    margin: 0px;
+    padding-left: 90px;
+    font-family: Lato, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}    
+
+.about {
+    background-image: url('images/logo2.jpg');
+    height: 800px;
+    width: 100%;
+    margin-top: 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+
+}
+
+.btn {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    padding: 0.8rem 1.9rem;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    font-family: poppins, sans-serif;
+    
+    
+}
+
+.container {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.work {
+    font-size: 20px;
+    padding-top: 0px;
+    margin-top: 0px;
+}
+
+.image {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+}
+
+.formation {
+    width: 30%;
+    text-align: center;
+}
+
+.formation img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.formation p {
+    font-size: 16px;
+    color: red;
+    margin-top: 10px;
+    text-align: justify;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.AM {
+    filter: blur(5px);
+    width: 100%;
+    height: 500px;
+    margin: 0px;
+    padding: 0px;
+    margin-top: 10px;
+
+}
+
+.cv p {
+    font-size: 2rem;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    margin-top: 0px;
+    
+}
+
+.cv h3 {
+    font-size: 3rem;
+    color: red;
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Segoe UI', sans-serif;
+    padding-bottom: 5px;
+}
+
+.cv h4  {
+    font-size: 2rem;
+    color: red;
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Segoe UI', sans-serif;
+    padding-bottom: 5px;
+}
+
+.competences ul li {
+    list-style-type: none;
+    font-size: 1.5rem;
+    justify-content: space-between;
+    padding: 10px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.competences ul li i {
+    color: red;
+    padding-right: 10px;
+
+}
+
+.align{
+    display: flex;
+text-align: center;
+    padding: 0px;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    margin-top: 50px;
+    padding-top: 50px;
+    padding-bottom: 5px;
+}
+
+.contact p {
+    font-size: 20px;
+    padding-top: 0px;
+    margin-top: 0px;
+    text-align: center;
+    font-family :'Segoe UI', sans-serif;
+    padding-top: 30px;
+    margin-top: 10px;
+}
+
+.formulaire{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+
+
+
+.partage{
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+    text-align: center;
+}
+
+.formulaire label{
+     width: 100%;
+    max-width: 500px;
+    padding: 0px;
+    font-size: 16px;
+    box-sizing: border-box;
+    display: block;
+    text-align: left
+}
+
+#boutton{
+    background-color: black;
+    color: white;
+}
+.footer {
+  background-color:red;
+  color: white;
+  padding: 40px 20px;
+  font-family: sans-serif;
+  margin-top: 150px;
+  border-radius: 10px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-contact,
+.footer-links,
+.footer-social {
+  flex: 1;
+  max-width: 250px;
+  text-decoration: none;
+
+}
+
+.logo {
+  width: 150px;
+  margin-bottom: 15px;
+  
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.social-icons img {
+  width: 24px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-contact a{
+    text-decoration: none;
+    color: white;
+
+}
+
+.footer p{
+color: white;
+}
+.whatsapp-button {
+  background-color: #25D366;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.whatsapp-button:hover {
+  background-color: #1ebe5d;
+}
+
+.copyright {
+  font-size: 14px;
+  color: white;
+}
+
+.separateur { border: none;
+  border-top: 1px solid #000;
+  margin: 20px 0;
+}
+ 
+
+
+
+
+

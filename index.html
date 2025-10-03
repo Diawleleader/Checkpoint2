@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Section navigation -->
+    <header class="header">
+    <nav>
+            <ul>
+                <li><a href="#">ACCUEIL</a></li>
+                <li><a href="#about">A PROPOS</a></li>
+                <li><a href="#travail">TRAVAIL</a></li>
+                <li><a href="#cv">CURRICULUM VITAE</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+                
+                <a href="index.html" class="logo">
+            <img src="images/logo1.png" alt="Logo"  >
+        </a>
+        </nav>
+    </header>
+    <main>
+
+        <!-- section a propos -->
+
+        <section class="about" id="about">
+            <h1>Forme-toi aux <br>compétences<br> digitales et IA de<br> demain</h1>
+            <p>Des formations en IA, code, data, marketing et<br> design conçues pour lancer et faire évoluer ta <br>carrière</p><br>
+            <a href="#sp" class="btn">En savoir plus</a>
+        </section>
+
+        <!-- section travail -->
+        <section id="travail">
+            <div class="container">
+            <h2>Rejoins la formation qui correspond à tes ambitions</h2>
+            <p class="work">Que tu souhaites t’initier à un domaine, accélérer ta carrière avec une certification<br>
+                 internationale, ou changer de carrière, nous avons la formation faite pour toi</p>
+            </div>
+
+     <div class="image">
+       <div class="formation">
+         <img src="images/work1.jpg" alt="work1" width="30%" height="200px">
+         <p>Introduction au développement web</p>
+       </div>
+       <div class="formation">
+         <img src="images/work2.jpg" alt="work2" width="30%" height="200px">
+         <p>Introduction à l'intelligence artificielle</p>
+        </div>
+       <div class="formation">
+        <img src="images/work3.jpg" alt="work3" width="30%" height="200px">
+        <p>Introduction à la data</p>
+       </div>
+     </div>
+        </section>
+
+        <!-- Section Curriculum Vitae -->
+         <section class="cv" id="cv">
+            <img src="images/cv.png" alt="Curriculum Vitae" class="AM">
+                <p>GoMyCode accompagne chaque étudiant dans son parcours vers l’excellence,<br> 
+                    en valorisant la diversité, la créativité et l’apprentissage par la pratique.</p>
+
+                    <h3>Nos talents</h3>
+                    <p>Nos étudiants sont formés pour devenir des professionnels du numérique, <br>
+                        capables de concevoir, développer et déployer des solutions innovantes dans des environnements réels.</p>
+                        <h4>Nos compétences</h4>
+                    <div class="competences">
+                        <ul class="align">
+                            <li><i class="fas fa-laptop-code"></i> Développement Web</li>
+                            <li><i class="fas fa-chart-line"></i> Analyse et visualisation de données</li>
+                            <li><i class="fas fa-brain"></i> Intelligence artificielle et apprentissage automatique</li>
+                            <li><i class="fas fa-project-diagram"></i> Gestion de projets numériques</li>
+                            <li><i class="fas fa-paint-brush"></i> Compétences en design UX/UI</li>
+                        </ul>
+                        </div>
+         </section>
+
+         <!-- Section Contact -->
+          <section class="contact" id="contact"><br><br>
+            <h2>Rejoins une communauté de leaders et de passionnés <br>d'apprentissage.</h2>
+            <p>Remplis le formulaire ci-dessous pour recevoir les détails du programme qui <br>t'intéresse.</p>
+            <form action="" class="formulaire" id="sp">
+                <label for="nom">Nom*</label><br>
+                <input type="text" name="nom" placeholder="Nom" required  class="partage"><br><br>
+                <label for="prenom">Prénom*</label><br>
+                <input type="text" name="prenom" placeholder="Prénom" required class="partage"><br><br>
+                <label for="telephone">Téléphone*</label><br>
+                <input type="tel" name="telephone" placeholder="Téléphone" required class="partage"><br><br>    
+                <label for="email">Email*</label><br>
+                <input type="email" name="email" placeholder="Email" required class="partage"><br><br>
+                <label for="hackerspace">Hackerspace*</label><br>
+            <select name="hackerspace" class="partage">
+                <option value="Sélectionner">Sélectionnez une option</option>
+                <option value="Point E Hackerspace">Point E Hackerspace</option>
+                <option value="Yoff Hackerspace">Yoff Hackerspace</option>
+                <option value="Mermoz Hackerspace">Mermoz Hackerspace</option>
+                <option value="senegal Online Hackerspace">Senegal Online Hackerspace</option>
+                </select><br><br>
+                <label for="Produit">Produit*</label><br>
+                <select name="Produit" class="partage">
+                    <option value="Sélectionner">Sélectionnez un Produit</option>
+                    <option value="Formation en présentiel">Formation en présentiel</option>
+                    <option value="Formation en ligne">Formation en ligne</option>
+                    <option value="Bootcamps intensifs">Bootcamps intensifs</option>
+                    <option value="Ateliers et séminaires">Ateliers et séminaires</option>
+                </select><br><br>
+                <input type="submit" value="Envoyer" class="partage" id="boutton">
+            </form>
+
+          </section>
+
+    </main>
+
+    <footer class="footer">
+  <div class="footer-container">
+    <!-- Logo et contact -->
+    <div class="footer-contact">
+      <img src="images/logo1.png" alt="GoMyCode" class="logo">
+      <p>Immeuble Elh Omar Dia, Bd de St Louis, Dakar, Sénégal</p>
+      <p><a href="tel:+221775263859">+221 77 526 38 59</a></p>
+      <p><a href="mailto:hello@gomycode.com">hello@gomycode.com</a></p>
+    </div>
+
+    <!-- Liens navigation -->
+    <div class="footer-links">
+      <ul>
+        <li><a href="https://gomycode.com/sn/fr/about/">Nos formations</a></li>
+        <li><a href="https://gomycode.com/sn/fr/hackerspaces/">Hackerspaces</a></li>
+        <li><a href="https://gomycode.com/sn/fr/blog/">GOMYTECH</a></li>
+        <li><a href="https://gomycode.com/sn/fr/about/">Découvrir GOMYCODE</a></li>
+        <li><a href="https://gomycode.com/sn/fr/career/">Carrières</a></li>
+        <li><a href="https://gomycode.com/sn/fr/privacy-policy/">Politiques GOMYCODE</a></li>
+      </ul>
+    </div>
+
+    <!-- Réseaux sociaux -->
+    <div class="footer-social">
+      <p>Suivez-nous :</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/GomycodeSN/" target="_blank"><img src="images/facebook.png" alt="Facebook"></a>
+        <a href="https://nl.linkedin.com/school/gomycode/" target="_blank"><img src="images/linkedin.png" alt="LinkedIn"></a>
+        <a href="https://www.youtube.com/c/GoMyCode/videos" target="_blank"><img src="images/youtube.png" alt="YouTube"></a>
+        <a href="https://www.instagram.com/gomycode.senegal/" target="_blank"><img src="images/instagram.png" alt="Instagram"></a>
+        <a href="https://x.com/GomycodeS" target="_blank"><img src="images/x.png" alt="X"></a>
+      </div>
+    </div>
+  </div>
+
+  <hr class="separateur">
+
+  <!-- Bas de page -->
+  <div class="footer-bottom">
+    <p class="copyright">© 2025 Diaw le leader Dev. Tous droits réservés.</p>
+    <a href="https://wa.me/221775263859" class="whatsapp-button" target="_blank">Discuter avec nous sur WhatsApp</a>
+  </div>
+</footer>
+</body>
+</html>
